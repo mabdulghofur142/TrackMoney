@@ -1,0 +1,6 @@
+{
+  "name": "Aplikasi Tracker Keuangan AI",
+  "description": "Aplikasi pelacak keuangan pribadi berbasis web dengan asisten cerdas Gemini AI untuk pencatatan otomatis, pemindaian struk, dan analisis finansial.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
